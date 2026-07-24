@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bangla Voice Typing</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div id="micIcon" class="mic-icon">🎙️</div>
+      <div>
+        <h1>বাংলা ভয়েস টাইপিং</h1>
+        <p id="status">প্রস্তুত হচ্ছে…</p>
+      </div>
+    </header>
+
+    <div id="live" class="live" hidden></div>
+
+    <button id="setupButton" class="primary" hidden>মাইক্রোফোন সেটআপ করুন</button>
+    <button id="retryButton" class="primary" hidden>আবার চেষ্টা করুন</button>
+    <button id="stopButton" class="danger" hidden>বন্ধ করুন</button>
+    <button id="settingsButton" class="secondary" hidden>Chrome microphone settings</button>
+
+    <p class="hint">Voice typing চলার সময় এই ছোট window খোলা রাখুন। Input আগে select করে তারপর extension icon চাপুন।</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

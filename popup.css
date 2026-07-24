@@ -1,0 +1,50 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  width: 360px;
+  margin: 0;
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: Inter, "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif;
+}
+main { padding: 16px; }
+header { display: flex; gap: 12px; align-items: flex-start; }
+.mic-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: #1e293b;
+  font-size: 22px;
+  flex: 0 0 auto;
+}
+.mic-icon.listening { background: #166534; }
+.mic-icon.error { background: #991b1b; }
+h1 { margin: 0 0 4px; font-size: 18px; }
+#status { margin: 0; color: #cbd5e1; font-size: 13px; line-height: 1.45; }
+.live {
+  margin-top: 14px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  min-height: 42px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+button {
+  width: 100%;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 11px;
+  padding: 11px 12px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:disabled { opacity: .6; cursor: wait; }
+.primary { background: #2563eb; color: white; }
+.danger { background: #dc2626; color: white; }
+.secondary { background: #334155; color: white; }
+.hint { margin: 12px 0 0; color: #94a3b8; font-size: 12px; line-height: 1.45; }

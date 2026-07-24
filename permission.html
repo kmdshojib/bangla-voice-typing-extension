@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Microphone Setup — Bangla Voice Typing</title>
+  <link rel="stylesheet" href="permission.css">
+</head>
+<body>
+  <main>
+    <div class="icon">🎙️</div>
+    <h1>Extension microphone setup</h1>
+    <p id="status">নিচের button চাপুন। Chrome permission চাইলে <strong>Allow</strong> দিন।</p>
+    <button id="enableButton" class="primary">মাইক্রোফোন permission দিন</button>
+    <button id="returnButton" class="success" hidden>Website-এ ফিরে যান</button>
+    <button id="settingsButton" class="secondary" hidden>Chrome microphone settings</button>
+    <div class="note">
+      <strong>নোট:</strong> Gemini website-এর microphone permission এবং এই extension-এর permission আলাদা। এটি শুধু একবার করতে হবে।
+    </div>
+  </main>
+  <script src="permission.js"></script>
+</body>
+</html>
