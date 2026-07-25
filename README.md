@@ -13,13 +13,6 @@ A Chrome/Edge Manifest V3 extension for Bangla (`bn-BD`) voice typing into the l
 7. Return to the website, select the field again, and click the extension icon.
 8. Keep the popup open while speaking.
 
-## v1.6.0 fixes
-
-- Permission is requested from a full extension page instead of a small popup.
-- Uses the authorized microphone `MediaStreamTrack` directly with `SpeechRecognition.start(track)` on Chrome 135+.
-- Adds startup timeouts so the UI cannot remain stuck on “preparing”.
-- Keeps the microphone track alive for the full recognition session.
-- Continues to support normal form fields, React/Next.js inputs, and contenteditable editors such as Gemini.
 
 ## Spoken punctuation
 
